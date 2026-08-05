@@ -1,0 +1,357 @@
+/* ==========================================================================
+   Sanyang Properties Design System (Style Guide Compliant)
+   ========================================================================== */
+
+/* Font Declarations (WOFF2 Self-Hosted) */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  src: url('../fonts/SchibstedGrotesk-VariableFont_wght.woff2') format('woff2');
+  font-weight: 600 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  src: url('../fonts/IBMPlexSans-VariableFont_wght.woff2') format('woff2');
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+:root {
+  /* Color Palette */
+  --color-navy: #12263A;
+  --color-brass: #C2A050;
+  --color-brass-dark: #A5863B;
+  --color-sand: #F4EFE7;
+  --color-slate: #5B6B7B;
+  --color-border: #E2DACE;
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  --font-display: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Spacing Scale */
+  --space-xs: 0.5rem;   /* 8px */
+  --space-sm: 1rem;     /* 16px */
+  --space-md: 1.5rem;   /* 24px */
+  --space-lg: 2.5rem;   /* 40px */
+  --space-xl: 4rem;     /* 64px */
+
+  /* Components */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --transition-default: all 0.3s ease;
+  --shadow-card-hover: 0 18px 40px rgba(18, 38, 58, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-navy);
+  background-color: var(--color-sand);
+}
+
+/* Layout Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+section {
+  padding: var(--space-xl) 0;
+}
+
+/* Typography Hierarchy */
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--color-navy);
+  letter-spacing: -0.01em;
+  text-transform: none; /* Sentence case only */
+}
+
+h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero h1 {
+  font-size: 3.4rem;
+}
+
+h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+}
+
+h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+p {
+  color: var(--color-navy);
+  margin-bottom: var(--space-sm);
+}
+
+p.secondary-text {
+  color: var(--color-slate);
+}
+
+/* Kicker Label */
+.kicker {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--color-brass);
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+/* Rule Accent Bar */
+.rule-accent {
+  width: 60px;
+  height: 2px;
+  background-color: var(--color-brass);
+  margin-bottom: var(--space-md);
+}
+
+/* Header & Navigation */
+header {
+  background-color: var(--color-navy);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-md) 0;
+}
+
+.logo {
+  font-family: var(--font-display);
+  color: var(--color-white);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--color-brass);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: var(--space-md);
+}
+
+nav a {
+  color: var(--color-white);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius-sm);
+  transition: var(--transition-default);
+}
+
+nav a:hover,
+nav a.active {
+  background-color: var(--color-brass);
+  color: var(--color-navy);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.85rem 2rem;
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: var(--transition-default);
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: var(--color-brass);
+  color: var(--color-navy);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-brass-dark);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border-color: var(--color-navy);
+  color: var(--color-navy);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+/* Cards & Listing Cards */
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  padding: var(--space-md);
+  flex: 1 1 300px;
+  transition: var(--transition-default);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--color-brass);
+}
+
+/* Wide Hero Image Styling */
+.hero img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: var(--border-radius-md);
+  margin-top: var(--space-md);
+  display: block;
+}
+
+/* Uniform Card Image Dimensions */
+.card figure {
+  overflow: hidden;
+  border-radius: var(--border-radius-sm);
+  margin-bottom: var(--space-sm);
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.badge-pill {
+  display: inline-block;
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  margin-bottom: var(--space-xs);
+}
+
+.price {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-brass);
+}
+
+/* Form Styling */
+form {
+  background: var(--color-white);
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+}
+
+.form-group {
+  margin-bottom: var(--space-md);
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.85rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-sm);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--color-brass);
+}
+
+/* Footer */
+footer {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  padding: var(--space-xl) 0;
+  margin-top: var(--space-xl);
+  text-align: center;
+}
+
+footer p {
+  color: var(--color-white);
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .grid-container {
+    flex-direction: column;
+  }
+
+  .hero img {
+    height: 260px; /* Slightly shorter on mobile devices */
+  }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Sanyang Properties</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Sanyang <span>Properties</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="listings.html">Listings</a></li>
+          <li><a href="contact.html" class="active">Contact Us</a></li>
+          <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Get in Touch with Sanyang Properties</h1>
+      <p>Have questions about a listing or want to schedule a site visit? Send us a message or reach out through our office details below.</p>
+    </section>
+
+    <section class="contact-layout">
+      
+      <!-- Business Info Outside Form -->
+      <div class="contact-info">
+        <h2>Office Location & Info</h2>
+        <p>Visit our head office or reach out to our team during office hours.</p>
+        <ul>
+          <li><strong>Address:</strong> Coastal Highway, Sanyang Village, West Coast Region, The Gambia</li>
+          <li><strong>Phone:</strong> +220 593 8247 / +220 622 8324</li>
+          <li><strong>Email:</strong> info@sanyangproperties.gm</li>
+          <li><strong>Working Hours:</strong> Monday – Saturday: 8:00 AM – 5:00 PM</li>
+        </ul>
+        <p style="margin-top: 1rem;">
+          <a href="https://maps.google.com" target="_blank">Find Us on Google Maps</a>
+        </p>
+      </div>
+
+      <!-- Accessible Form Structure -->
+      <div class="contact-form-container">
+        <h2>Inquiry Form</h2>
+        <form action="#" method="post">
+          
+          <div class="form-group">
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="full-name" required placeholder="e.g., fansu Sanyang">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required placeholder="e.g., fansu@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required placeholder="e.g., +220 5938247">
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-type">Inquiry Type:</label>
+            <select id="inquiry-type" name="inquiry-type" required>
+              <option value="" disabled selected>Select an option</option>
+              <option value="buy">Property Purchase</option>
+              <option value="sell">Property Listing / Sale</option>
+              <option value="site-visit">Book a Site Inspection</option>
+              <option value="general">General Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Tell us more about what you are looking for..."></textarea>
+          </div>
+
+          <div class="btn-group">
+            <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+            <button type="reset" class="btn btn-secondary">Reset</button>
+          </div>
+
+        </form>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Sanyang Properties. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
